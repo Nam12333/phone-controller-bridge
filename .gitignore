@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+.kotlin/
+
+# Built APKs (published via GitHub Releases instead)
+*.apk
+
+# Logs and local stuff
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

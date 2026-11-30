@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sony 0x054C: DualShock 4 v1 (0x05C4), DualShock 4 v2 (0x09CC), PS4-Funkadapter (0x0BA0) -->
+    <usb-device vendor-id="1356" product-id="1476" />
+    <usb-device vendor-id="1356" product-id="2508" />
+    <usb-device vendor-id="1356" product-id="2976" />
+    <!-- Sony 0x054C: DualSense (0x0CE6), DualSense Edge (0x0DF2) -->
+    <usb-device vendor-id="1356" product-id="3302" />
+    <usb-device vendor-id="1356" product-id="3570" />
+    <!-- Nintendo 0x057E: Switch Pro Controller (0x2009) -->
+    <usb-device vendor-id="1406" product-id="8201" />
+    <!-- Xbox One / Series X|S und kompatible (GIP): Interface 0xFF / 0x47 / 0xD0 -->
+    <usb-device class="255" subclass="71" protocol="208" />
+    <!-- Xbox 360 kabelgebunden und kompatible: Interface 0xFF / 0x5D / 0x01 -->
+    <usb-device class="255" subclass="93" protocol="1" />
+</resources>
